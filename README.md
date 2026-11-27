@@ -1,7 +1,6 @@
 # robust-outliers
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-robust-outliers)](https://pypi.org/project/trysac-robust-outliers/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-robust-outliers)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u268-robust-outliers/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u268-robust-outliers/actions/workflows/ci.yml)
 
 Robust outlier detection with modified z-scores from the median absolute deviation, Tukey fences on inclusive quartiles and a Hampel filter for series, with explicit bounds
@@ -12,10 +11,12 @@ Mean and standard deviation outlier rules fail on exactly the data that has outl
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-robust-outliers
+pip install "git+https://github.com/Trysac/u268-robust-outliers"
 # or
-uv add trysac-robust-outliers
+uv add "git+https://github.com/Trysac/u268-robust-outliers"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies; the package uses the standard library (`statistics`, `math`, `logging`, `argparse`).
